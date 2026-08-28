@@ -5,6 +5,7 @@ The application allows users to create their own WireWorld patterns, visualize e
 
 
 ## 🔎 Preview
+<img width="1280" height="679" alt="WireWorld_Simulation" src="https://github.com/user-attachments/assets/3eccbd89-c788-4a3b-8972-3c00d3454850" />
 
 
 ## ⚙️ Features
@@ -41,6 +42,7 @@ python WireWorld_Simulation.py
 ```
 
 Make sure that the image file `Inspiration.png` is located in the same directory as `WireWorld_Simulation.py`.
+
 
 ## 💡 Usage
 
